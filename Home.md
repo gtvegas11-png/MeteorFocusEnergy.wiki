@@ -23,3 +23,4 @@ Production pipelines for connecting to cloud infrastructure nodes to parse, clea
 *Looking for a managed alternative to hosting complex GRIB file parsers, handling multi-terabyte spatial databases, and dealing with model network request delays?*
 
 ### 🖥️ **Track real-time model changes updating live down to the second on our [Interactive Terminal Dashboard Interface](https://gtvegas11-png.github.io/metofocus/).**
+* **[[Legal Disclaimer and Liability Waiver]]** — Essential operational safeguards, risk disclosures, and regulatory parameter boundaries for systematic execution integrations.
