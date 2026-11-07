@@ -17,6 +17,7 @@ Production pipelines for connecting to cloud infrastructure nodes to parse, clea
 * **[[Parsing NOAA GFS GRIB2 Data via Python]]** — How to target NOAA S3 AWS buckets using `xarray` and the `cfgrib` matrix slicing engine without crashing high-frequency cloud containers.
 * **[[Ensemble Consensus Matrix Modeling]]** — Handling the structural distribution profiles of multiple forecast variations simultaneously.
 * **[[NOAA Data Sources & Methodology]]** — Documentation of the NOAA datasets, data processing workflows, and weather indicators powering MeteorFocus.
+* **[[NOAA Station Network & Historical Observations]]** — Documentation of the 105-station network, historical observations, geographic coverage, and station-level analytics.
 ---
 
 ## 🔴 MeteorFocus Live Intelligence
