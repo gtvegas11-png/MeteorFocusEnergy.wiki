@@ -16,7 +16,7 @@ Deep-dive formulas used by systematic energy desks, power grids, and agricultura
 Production pipelines for connecting to cloud infrastructure nodes to parse, clean, and map multidimensional meteorological data blocks.
 * **[[Parsing NOAA GFS GRIB2 Data via Python]]** — How to target NOAA S3 AWS buckets using `xarray` and the `cfgrib` matrix slicing engine without crashing high-frequency cloud containers.
 * **[[Ensemble Consensus Matrix Modeling]]** — Handling the structural distribution profiles of multiple forecast variations simultaneously.
-
+* **[[NOAA Data Sources & Methodology]]** — Documentation of the NOAA datasets, data processing workflows, and weather indicators powering MeteorFocus.
 ---
 
 ## 🔴 MeteorFocus Live Intelligence
