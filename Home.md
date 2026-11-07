@@ -18,6 +18,7 @@ Production pipelines for connecting to cloud infrastructure nodes to parse, clea
 * **[[Ensemble Consensus Matrix Modeling]]** — Handling the structural distribution profiles of multiple forecast variations simultaneously.
 * **[[NOAA Data Sources & Methodology]]** — Documentation of the NOAA datasets, data processing workflows, and weather indicators powering MeteorFocus.
 * **[[NOAA Station Network & Historical Observations]]** — Documentation of the 105-station network, historical observations, geographic coverage, and station-level analytics.
+* **[[County-Level Weather Intelligence & Methodology]]** — Documentation of county-level NOAA observations, geographic processing, temperature layers, and HDD/CDD calculations.
 ---
 
 ## 🔴 MeteorFocus Live Intelligence
