@@ -53,3 +53,4 @@ MeteorFocus combines weather intelligence with reported energy data to provide a
 - **U.S. Energy Information Administration (EIA):** Reported energy production, sales, and generation data.
 
 **Important distinction:** EIA figures are reported energy statistics. GFS-derived HDD/CDD values are weather-based indicators, not measured energy demand, actual consumption, commodity prices, or validated price forecasts.
+**Detailed documentation:** [[Energy & Commodity Market Intelligence](https://github.com/gtvegas11-png/meteorfocus/wiki/Home/Energy-and-Commodity-Market-Intelligence)](Energy-and-Commodity-Market-Intelligence)
