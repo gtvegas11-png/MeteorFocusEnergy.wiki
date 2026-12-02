@@ -27,3 +27,29 @@ Explore weather observations, historical station records, county-level indicator
 
 ### 🖥️ [Open the Interactive MeteorFocus Dashboard](https://gtvegas11-png.github.io/meteorfocus/)
 * **[[Legal Disclaimer and Liability Waiver]]** — Essential operational safeguards, risk disclosures, and regulatory parameter boundaries for systematic execution integrations.
+## ⚡ Energy & Commodity Market Intelligence
+
+MeteorFocus combines weather intelligence with reported energy data to provide additional context for energy operations and commodity research.
+
+### National Energy Intelligence
+- **Natural Gas:** U.S. marketed natural gas production from the EIA.
+- **Electricity Generation:** U.S. electric power generation data from the EIA.
+
+### Alaska Energy Intelligence
+- **Natural Gas:** Alaska natural gas production.
+- **Crude Oil:** Alaska crude oil production.
+- **Electricity Sales:** Alaska retail electricity sales.
+- **Renewable Generation:** Alaska renewable electricity generation.
+
+### Weather-Driven Energy Indicators
+- National and regional heating degree day (HDD) indicators.
+- National and regional cooling degree day (CDD) indicators.
+- Alaska GFS forecast-based HDD and CDD outlook.
+- Degree-day calculations use a 65°F reference temperature.
+
+### Data Sources & Methodology
+- **NOAA Global Forecast System (GFS):** Forecast-based weather indicators.
+- **NOAA/NWS:** Weather observations and station data where available.
+- **U.S. Energy Information Administration (EIA):** Reported energy production, sales, and generation data.
+
+**Important distinction:** EIA figures are reported energy statistics. GFS-derived HDD/CDD values are weather-based indicators, not measured energy demand, actual consumption, commodity prices, or validated price forecasts.
