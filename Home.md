@@ -54,3 +54,20 @@ MeteorFocus combines weather intelligence with reported energy data to provide a
 
 **Important distinction:** EIA figures are reported energy statistics. GFS-derived HDD/CDD values are weather-based indicators, not measured energy demand, actual consumption, commodity prices, or validated price forecasts.
 **Detailed documentation:** [[Energy & Commodity Market Intelligence](https://github.com/gtvegas11-png/meteorfocus/wiki/Home/Energy-and-Commodity-Market-Intelligence)](Energy-and-Commodity-Market-Intelligence)
+---
+
+## 🧭 Additional Weather Intelligence Documentation
+
+### Alaska and Regional Coverage
+* **[[Alaska Weather Intelligence and Methodology]]** — Alaska forecast indicators, borough-level weather data, station coverage, and energy context.
+* **[[Regional Energy and Weather Intelligence]]** — Regional weather monitoring locations, energy-market context, and HDD/CDD indicators.
+
+### Forecast and Geographic Methodology
+* **[[NOAA Forecast Data & HDD-CDD Methodology]]** — GFS forecast processing, degree-day formulas, and calculation methodology.
+* **[[County-Level Weather Intelligence and Methodology]]** — County-level weather datasets, geographic processing, and map indicators.
+
+### Station Network Documentation
+* **[[NOAA Station Network and Historical Observations]]** — Station-level weather observations, historical records, and network coverage.
+
+### Dashboard Documentation
+* **[[Dashboard Features and Navigation]]** — Overview of dashboard sections, navigation, and available intelligence features.
