@@ -20,8 +20,8 @@ Primary sources include:
 
 Official resources:
 
-- https://www.ncei.noaa.gov/products/land-based-station/global-historical-climatology-network-daily
-- https://www.weather.gov/documentation/services-web-api
+- [NOAA GHCN-Daily](https://www.ncei.noaa.gov/products/land-based-station/global-historical-climatology-network-daily)
+- [National Weather Service API](https://www.weather.gov/documentation/services-web-api)
 
 ## 3. Station Network
 
@@ -39,7 +39,7 @@ Station records may include:
 - Heating Degree Days (HDD)
 - Cooling Degree Days (CDD)
 
-The availability of individual observations depends on the reporting station and source dataset.
+The network includes locations across Alaska, Hawaii, and the continental United States. Station coverage is determined by the locations included in the current dataset.
 
 ## 4. Regional Monitoring
 
@@ -62,13 +62,11 @@ Regional monitoring locations include:
 - Honolulu
 - Anchorage / Alaska
 
-These locations provide geographic reference points for regional weather intelligence.
+These locations provide geographic reference points for regional weather intelligence. They should not be interpreted as complete representations of each energy market's geographic footprint.
 
 ## 5. Alaska Station Network
 
-MeteorFocus includes a dedicated Alaska station monitoring component.
-
-The Alaska network is organized around eight locations:
+MeteorFocus includes a dedicated Alaska station monitoring component organized around eight locations:
 
 1. Anchorage
 2. Fairbanks
@@ -97,6 +95,8 @@ Historical data can support:
 - Regional weather research
 
 GHCN-Daily provides quality-controlled historical climate observations from stations around the world.
+
+The dashboard's historical station interface supports date selection and available historical trend visualizations.
 
 Historical records may be updated as NOAA processes additional information.
 
@@ -131,6 +131,8 @@ The station data pipeline includes:
 5. Calculating degree-day indicators where applicable.
 6. Organizing records for dashboard display.
 
+Large station datasets are divided into smaller JSON files to support more efficient delivery and processing.
+
 The project validates station records for missing coordinates and invalid observations.
 
 ## 9. Data Availability and Limitations
@@ -145,6 +147,7 @@ Important considerations include:
 - Missing observations should not be interpreted as zero.
 - Individual stations represent local conditions rather than an entire region.
 - Station coverage varies geographically.
+- Historical records may cover different date ranges depending on the station.
 
 MeteorFocus displays available information from its processed datasets and does not guarantee continuous reporting from every station.
 
@@ -160,6 +163,16 @@ The station network supports:
 - Energy-market weather context
 
 The station network is an important part of MeteorFocus's broader NOAA weather intelligence architecture.
+
+## 11. Future Development
+
+Potential improvements include:
+
+- Expanded station coverage
+- Additional historical datasets
+- Station comparison tools
+- Regional temperature anomaly analysis
+- Improved historical trend visualizations
 
 ---
 
