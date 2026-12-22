@@ -4,15 +4,15 @@
 
 MeteorFocus provides county-level weather intelligence using NOAA climate datasets and geographic boundary information.
 
-The county intelligence module is designed to help users explore observed weather conditions across the contiguous United States through an interactive geographic interface.
+The county intelligence module allows users to explore observed weather conditions across the contiguous United States through an interactive geographic interface.
 
-The system combines weather measurements, geographic boundaries, and calculated indicators to provide a detailed view of local and regional weather conditions.
+The system combines weather measurements, geographic boundaries, and calculated indicators to provide detailed local and regional weather information.
 
 ## 2. NOAA Data Sources
 
-The county weather system uses NOAA nClimGrid Daily data.
+The contiguous U.S. county weather system uses NOAA nClimGrid Daily data.
 
-nClimGrid provides gridded daily climate information across the contiguous United States.
+nClimGrid provides gridded daily climate information that supports geographic weather analysis.
 
 MeteorFocus uses these datasets to derive county-level weather summaries.
 
@@ -25,7 +25,7 @@ Primary data categories include:
 
 Official NOAA resource:
 
-https://www.ncei.noaa.gov/products/land-based-station/nclimgrid-daily
+[NOAA nClimGrid Daily](https://www.ncei.noaa.gov/products/land-based-station/nclimgrid-daily)
 
 ## 3. County Geographic Boundaries
 
@@ -37,19 +37,15 @@ The dashboard supports approximately 3,107 county and county-equivalent geograph
 
 County boundaries allow users to explore weather conditions at a more detailed geographic scale than a single national average.
 
-## 4. Weather Indicators
+## 4. Available Weather Indicators
 
 ### Temperature
 
-The temperature layer displays county-level observed temperature information.
-
-Temperature values provide context for local weather conditions and geographic differences.
+The temperature layer displays county-level observed temperature information and geographic differences.
 
 ### Heating Degree Days (HDD)
 
 HDD estimates how far temperatures fall below a 65°F reference temperature.
-
-Calculation:
 
 `HDD = max(0, 65 - Temperature)`
 
@@ -58,8 +54,6 @@ Higher values indicate colder conditions and potentially greater heating require
 ### Cooling Degree Days (CDD)
 
 CDD estimates how far temperatures rise above a 65°F reference temperature.
-
-Calculation:
 
 `CDD = max(0, Temperature - 65)`
 
@@ -75,7 +69,7 @@ Precipitation values are converted and presented in the dashboard's selected mea
 
 The county intelligence module includes an interactive U.S. map.
 
-Users can explore the available weather layers:
+Users can explore four primary weather layers:
 
 - Temperature
 - HDD
@@ -97,11 +91,21 @@ The processing workflow includes:
 3. Associating weather information with county geographic areas.
 4. Calculating HDD and CDD indicators using the 65°F reference.
 5. Organizing county records into a dashboard-compatible dataset.
-6. Loading the processed information into the interactive map.
+6. Loading processed information into the interactive map.
 
 This architecture separates dataset preparation from frontend map rendering.
 
-## 7. Alaska Geographic Intelligence
+## 7. Current Contiguous U.S. Dataset
+
+The preliminary October 2026 county dataset contains:
+
+- 3,107 county and county-equivalent records.
+- Temperature, HDD, CDD, and precipitation fields.
+- Observations through October 25, 2026.
+
+**Important:** This dataset represents a preliminary historical snapshot, not a continuously updated live county feed. Preliminary climate data may be revised as NOAA publishes updated information.
+
+## 8. Alaska Geographic Intelligence
 
 MeteorFocus also includes a dedicated Alaska borough and census-area intelligence module.
 
@@ -116,13 +120,13 @@ The Alaska module uses:
 
 The Alaska dataset supports 30 borough and census-area geographic units.
 
-Its geographic processing uses an Alaska-specific projected coordinate system (EPSG:3338) to support spatial calculations.
+Its geographic processing uses the Alaska Albers Equal Area projected coordinate system (EPSG:3338) to support spatial calculations.
 
-## 8. Data Coverage and Completeness
+## 9. Data Coverage and Completeness
 
-County-level datasets depend on the availability and publication schedule of the underlying NOAA data.
+County-level datasets depend on the availability and publication schedule of their underlying climate sources.
 
-MeteorFocus displays dataset dates and coverage information to help users understand the period represented by the map.
+MeteorFocus uses dataset dates and coverage information to help users understand the period represented by the map.
 
 Users should distinguish between:
 
@@ -133,7 +137,7 @@ Users should distinguish between:
 
 Preliminary datasets may be revised as NOAA publishes updated information.
 
-## 9. Methodological Limitations
+## 10. Methodological Limitations
 
 County-level weather intelligence has several important limitations:
 
@@ -146,7 +150,7 @@ County-level weather intelligence has several important limitations:
 
 The map should be used as a geographic weather intelligence tool rather than as a substitute for official local weather observations.
 
-## 10. Project Applications
+## 11. Project Applications
 
 County-level weather intelligence supports:
 
@@ -158,6 +162,17 @@ County-level weather intelligence supports:
 - Historical weather exploration
 
 It complements MeteorFocus's national weather indicators, regional station network, Alaska intelligence, and energy-market modules.
+
+## 12. Future Development
+
+Potential improvements include:
+
+- Expanded historical county coverage
+- Additional observation months
+- Improved Alaska and Hawaii coverage
+- Temperature anomaly layers
+- Regional heating and cooling demand comparisons
+- Historical county trend analysis
 
 ---
 
